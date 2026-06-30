@@ -1,0 +1,22 @@
+{
+  "name": "ha-studio-lead-machine",
+  "version": "2.8.5",
+  "description": "H.A Studio Lead Machine configuration",
+  "features": {
+    "next": true,
+    "tailwind": true,
+    "clerk": true,
+    "supabase": true
+  },
+  "defaults": {
+    "NEXT_PUBLIC_APP_NAME": "H.A Studio Lead Machine",
+    "NEXT_PUBLIC_APP_VERSION": "2.8.5",
+    "OLLAMA_BASE_URL": "http://localhost:11434",
+    "OLLAMA_MODEL": "llama3.2:3b",
+    "ENRICHMENT_BATCH_SIZE": 4,
+    "SCRAPER_MODE": "live",
+    "SCRAPER_LEAD_TIMEOUT_MS": 28000,
+    "SCRAPER_MAX_SCROLLS": 24,
+    "SCRAPER_DELAY_MS": 900
+  }
+}
